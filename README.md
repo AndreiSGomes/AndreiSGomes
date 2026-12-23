@@ -1,65 +1,41 @@
-### 👋 Olá, eu sou o Andrei!
+# Olá! Eu sou Andrei Gomes 👋
 
-🎯 **Desenvolvedor Java em formação | Spring Boot | JPA/Hibernate | PostgreSQL**
+**Profissional de QA | Em desenvolvimento para Java Backend**
 
-Formado em Sistemas de Informação, venho de uma base sólida como Analista de Testes (QA), onde desenvolvi um olhar analítico, atenção a detalhes e foco genuíno em qualidade — características que hoje carrego pra dentro do código que escrevo, não só pra fora dele.
+Sou formado em Sistemas de Informação e tenho experiência na área de qualidade de software. Atualmente, sigo desenvolvendo minhas competências em testes de software e aprofundando meus estudos em **Java para desenvolvimento backend**.
 
-Atualmente estou migrando minha atuação para **Desenvolvimento Backend com Java**, aprofundando conhecimentos em JDBC, JPA/Hibernate, Spring Boot e modelagem de dados, através de estudos práticos e projetos reais aplicados a problemas do dia a dia.
+Minha trajetória em QA contribui para minha forma de desenvolver: considero cenários de uso, regras de negócio, tratamento de erros e qualidade desde a implementação.
 
-Acredito que minha vivência em QA é um diferencial: entendo o impacto de um código mal estruturado na qualidade final do produto, e isso me ajuda a pensar em manutenibilidade, testes e boas práticas desde a modelagem inicial.
+## 🧪 Qualidade de Software (QA)
 
----
+- Testes funcionais, regressivos e exploratórios.
+- Automação de testes de API com Cypress.
+- Validação de requisições, códigos HTTP e respostas JSON.
+- Postman: conhecimentos básicos.
+- SQL: consultas e validação de dados.
+- Documentação de cenários e registro de defeitos.
 
-### 💻 Stack de Desenvolvimento
+## ☕ Desenvolvimento Backend
 
-- ☕ **Java** (17 LTS)
-- 🌱 **Spring Boot** / Spring Data JPA
-- 🗄 **JPA / Hibernate** (modelagem de entidades e relacionamentos)
-- 🐘 **PostgreSQL**
-- 🔧 **Maven**
-- 🌿 **Git & GitHub**
+- Java: estudos de fundamentos e orientação a objetos.
+- Spring Boot, APIs REST e persistência: em desenvolvimento nos estudos práticos.
+- JUnit 5 e Mockito: estudando testes automatizados em Java.
+- SQL, Git e GitHub.
 
-### 🧪 Base em Qualidade (background QA)
+> JUnit 5 e Mockito fazem parte dos meus estudos atuais; não os apresento como experiência profissional.
 
-- 🔍 Testes Manuais (Funcional, Regressivo, Exploratório)
-- 🚀 Cypress (E2E & API)
-- 📜 JavaScript
-- 🗄 SQL (consultas e manipulação)
+## 🚀 Projetos em destaque
 
-> Trago essa bagagem de QA como diferencial na hora de desenvolver: penso em cenários de borda, testabilidade e confiabilidade desde a construção do código.
+| Projeto | Área | Descrição |
+|---|---|---|
+| [estudos_cypress](https://github.com/AndreiSGomes/estudos_cypress) | QA | Prática de automação de testes de API com Cypress e Serverest. |
+| [sistema-escolar](https://github.com/AndreiSGomes/sistema-escolar) | Backend | Projeto de estudo em Java. Consulte o README do repositório para tecnologias e funcionalidades. |
 
----
+## 🎯 Objetivo profissional
 
-### 📚 Em Desenvolvimento
+Busco oportunidades em **QA / Testes de Software** e em **Desenvolvimento Backend Java**, com interesse principal em evoluir profissionalmente como desenvolvedor backend. Estou aberto a oportunidades em qualidade de software nas quais possa contribuir com minha experiência e continuar aprendendo.
 
-- 🔁 Spring Security (autenticação e autorização)
-- 🌐 Construção de APIs REST completas (CRUD, DTOs, tratamento de exceções)
-- 🧩 Modelagem de dados e relacionamentos em JPA (`@OneToMany`, `@ManyToOne`, `@ManyToMany`)
-- 📖 Documentação de API com Swagger/OpenAPI
+## 📫 Contato
 
----
-
-### 📌 Projeto em Destaque
-
-**🏫 Sistema Escolar** — projeto pessoal de estudo, desenvolvido do zero e documentado passo a passo:
-- Modelagem de dados completa (diagrama ER) adaptada à realidade do ensino básico brasileiro
-- Entidades: Aluno, Professor, Turma, Disciplina, Notas e Faltas
-- API REST em Java + Spring Boot + JPA/Hibernate + PostgreSQL
-- Arquitetura em camadas (entidades, repositórios, serviços, controllers)
-
-🔗 [Sistema Escolar](https://github.com/AndreiSGomes/sistema-escolar)
-
----
-
-### 🎯 Objetivo Profissional
-
-Atuar como **Desenvolvedor(a) Java Backend**, unindo minha experiência prévia em qualidade de software à construção de soluções robustas, bem testadas e com atenção aos detalhes — do design da API ao dado persistido no banco.
-
----
-
-### 📫 Vamos nos conectar?
-
-- 💼 LinkedIn: [linkedin.com/in/andreisgomes](https://www.linkedin.com/in/andreisgomes/)
-
-
-
+- [LinkedIn](https://www.linkedin.com/in/andreisgomes/)
+- [GitHub](https://github.com/AndreiSGomes)
